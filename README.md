@@ -1,3 +1,5 @@
+
+
 ![](https://img.shields.io/badge/Version-1.0.0-green.svg)
 ![](https://img.shields.io/badge/License-MIT-blue.svg)
 ![](https://img.shields.io/badge/Author-SDUTSecLab-yellow.svg)
@@ -12,7 +14,7 @@ python3.6 + Django 2.1.7 + 10.3.9-MariaDB or Mysql-8.0 + REST Framework 3.9.2 + 
 ## 部署
 基于ubuntu 18 LTS版本
 
-安装mysql、redis 并在setting.py中配置连接信息
+安装mysql、redis 并在settings.py中配置连接信息
 
 创建虚拟环境基于python3.6
 
@@ -115,9 +117,3 @@ CORS实现：django-cors-headers
 redis监控： http://www.treesoft.cn/dms.html
 
 sentry: https://github.com/getsentry/sentry
-
-
-
-
-  
-
